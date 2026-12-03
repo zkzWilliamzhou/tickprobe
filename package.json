@@ -1,0 +1,20 @@
+{
+  "name": "tickprobe",
+  "version": "0.1.0",
+  "description": "Probe the real semantics of clocks in any JS runtime: monotonicity, resolution, backward jumps and pause sensitivity for Date.now, performance.now and more. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "tickprobe": "bin/tickprobe.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
